@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="MaiorIdade"/>
+        <attribute name="authors" value="murilo.vagoliveira"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-27 04:51:46 "/>
+        <attribute name="created" value="bXVyaWxvLnZhZ29saXZlaXJhO1NBTjA2NzQ0MDZXMTEtMTsyMDI1LTA4LTI3OyIwNDoxOToyNiAiOzM5NTg="/>
+        <attribute name="edited" value="bXVyaWxvLnZhZ29saXZlaXJhO1NBTjA2NzQ0MDZXMTEtMTsyMDI1LTA4LTI3OyIwNDo1MTo0NiAiOzE7NDA2NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Nome" type="String" array="False" size=""/>
+            <declare name="Idade" type="Integer" array="False" size=""/>
+            <declare name="FaixaEtaria" type="String" array="False" size=""/>
+            <output expression="&quot;Qual seu nome?&quot;" newline="True"/>
+            <input variable="Nome"/>
+            <output expression="&quot;Qual sua idade?&quot;" newline="True"/>
+            <input variable="Idade"/>
+            <if expression="Idade &gt; 60">
+                <then>
+                    <assign variable="FaixaEtaria" expression="&quot;Melhor idade&quot;"/>
+                </then>
+                <else>
+                    <if expression="Idade &gt;= 26">
+                        <then>
+                            <assign variable="FaixaEtaria" expression="&quot;Adulto&quot;"/>
+                        </then>
+                        <else>
+                            <if expression="Idade &gt;= 18">
+                                <then>
+                                    <assign variable="FaixaEtaria" expression="&quot;Jovem&quot;"/>
+                                </then>
+                                <else>
+                                    <if expression="Idade &gt;= 12">
+                                        <then>
+                                            <assign variable="FaixaEtaria" expression="&quot;Adolescente&quot;"/>
+                                            <output expression="Nome &amp; &quot; Seu acesso foi negado!&quot; &amp; &quot; Voce possui &quot; &amp; Idade &amp; &quot; anos de idade e apenas maior de 18 pode ingressar&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <assign variable="FaixaEtaria" expression="&quot;Crian&#231;a&quot;"/>
+                                            <output expression="Nome &amp; &quot; Seu acesso foi negado!&quot; &amp; &quot; Voce possui &quot; &amp; Idade &amp; &quot; anos de idade e apenas maior de 18 pode ingressar&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
